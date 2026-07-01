@@ -143,6 +143,43 @@ These projects are part of my practical learning portfolio. Each project is buil
 ### Project 1
 
 Name:
+Google & Meta Ads Campaign Report Generator
+
+Short Description:
+A practical local JavaScript campaign planning dashboard and portfolio project that takes a short business brief and generates a full Google Ads and Meta Ads campaign report with strategy, keywords, ad copy, budget allocation, KPI targets, funnel planning, and a 7-day launch plan.
+
+Category:
+Performance Marketing / Campaign Planning
+
+Key Features:
+- Short brief to full campaign report workflow
+- Google Ads planning section
+- Meta Ads planning section
+- Industry-specific keyword ideas
+- Ad copy variations
+- Budget allocation with currency support
+- KPI target suggestions
+- Funnel and landing page plan
+- 7-day launch plan
+- Export report feature
+- Reset functionality
+- No external APIs
+
+Tech Stack:
+HTML, CSS, JavaScript, GitHub Pages
+
+Live Demo:
+https://fazilprojects.github.io/google-meta-ads-campaign-planner/
+
+GitHub Repo:
+https://github.com/FazilProjects/google-meta-ads-campaign-planner
+
+Status:
+Completed live portfolio project
+
+### Project 2
+
+Name:
 AI Business Research & Lead CRM Dashboard
 
 Short Description:
@@ -172,7 +209,7 @@ https://github.com/FazilProjects/ai-business-research-crm-dashboard
 Status:
 Completed advanced version
 
-### Project 2
+### Project 3
 
 Name:
 AI Lead Generation Dashboard
@@ -201,7 +238,7 @@ https://github.com/FazilProjects/ai-lead-generation-dashboard
 Status:
 Completed first version
 
-### Project 3
+### Project 4
 
 Name:
 Ecommerce Product Research System
@@ -231,7 +268,7 @@ https://github.com/FazilProjects/ecommerce-product-research-system
 Status:
 Completed first version
 
-### Project 4
+### Project 5
 
 Name:
 AI Content Repurposing Workflow

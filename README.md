@@ -27,6 +27,15 @@ The goal is to present real learning progress clearly and professionally without
 
 ## Featured Projects
 
+### Google & Meta Ads Campaign Report Generator
+
+A local JavaScript campaign planning dashboard and portfolio project that turns a short business brief into a Google Ads and Meta Ads campaign report with strategy, keywords, ad copy, budget allocation, KPI targets, funnel planning, and a 7-day launch plan.
+
+- Live Demo: [google-meta-ads-campaign-planner](https://fazilprojects.github.io/google-meta-ads-campaign-planner/)
+- GitHub Repo: [FazilProjects/google-meta-ads-campaign-planner](https://github.com/FazilProjects/google-meta-ads-campaign-planner)
+- Category: Performance Marketing / Campaign Planning
+- Status: Completed live portfolio project
+
 ### AI Business Research & Lead CRM Dashboard
 
 An advanced AI-style business research and lead CRM dashboard with lead scoring, kanban pipeline, saved leads, search/filter, follow-up tracking, CSV export, and outreach support.
